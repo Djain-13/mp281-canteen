@@ -1,0 +1,12 @@
+paths:
+  train: data/raw/train.csv
+  later: data/raw/later.csv
+  holdout: data/raw/holdout_features.csv
+  model: models/model.joblib
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment: canteen-plates
+  model_name: canteen-plates-model
+target: plates_sold
+features: [students_on_campus, menu_price_rs, temp_c, exam_days_left,
+           special_dishes, queue_minutes_yesterday, day_type, block]
