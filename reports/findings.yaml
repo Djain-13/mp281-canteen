@@ -38,25 +38,25 @@ data_issues:
     true_levels: null      # how many real categories there are after cleaning
 
 tracking:
-  experiment_name: null
-  best_run_id: null        # the MLflow run id of your v1 model
-  registered_model_name: null
-  champion_version: null
+  experiment_name: "canteen-plates"
+  best_run_id: "3d43755eed3f4f48ac171f9991723ddb"
+  registered_model_name: "canteen-plates-model"
+  champion_version: 2
 
 monitoring:
-  psi:                     # cleaned train.csv vs later.csv, 10 bins
-    students_on_campus: null
-    menu_price_rs: null
-    temp_c: null
-    exam_days_left: null
-    special_dishes: null
-    queue_minutes_yesterday: null
-  most_drifted_feature: null
-  mae_by_group:            # v1 on later.csv, per value of block
-    'A-Block': null
-    'B-Block': null
-    'Hostel': null
-  worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+  psi:
+    students_on_campus: 0.0224
+    menu_price_rs: 0.0503
+    temp_c: 3.986
+    exam_days_left: 0.0381
+    special_dishes: 0.03
+    queue_minutes_yesterday: 0.0841
+  most_drifted_feature: "temp_c"
+  mae_by_group:
+    'A-Block': 37.36
+    'B-Block': 44.38
+    'Hostel': 64.47
+  worst_served_group: "Hostel"
+  mae_v1_on_check: 48.54
+  mae_v2_on_check: 37.58
+  decision: "promote"
